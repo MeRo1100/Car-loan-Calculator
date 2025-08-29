@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+        <title>Car Loan Calculator</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body background="king.jpg"></body>
+<body>
+    
+    <div class="section" id="section1">
+<h1>Car Loan Calculator</h1>
+</div> 
+        
+    <form id="loan-form">
+        <div class="form-group">
+            <label for="loan-amount">Loan Amount:</label>
+            <input type="number" id="loan-amount" name="loanAmount" required>
+        </div>
+        <div class="form-group">
+            <label for="interest-rate">Interest Rate (%):</label>
+            <input type="number" id="interest-rate" name="interestRate" required>
+        </div>
+        <div class="form-group">
+            <label for="loan-term">Loan Term (Years):</label>
+            <input type="number" id="loan-term" name="loanTerm" required>
+        </div>
+        <button type="button" onclick="calculatePayment()">Calculate Payment</button>
+        <p id="result"></p>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>

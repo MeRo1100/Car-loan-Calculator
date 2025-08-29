@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a9dff1;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    text-align: left;
+    height: 100vh;
+    #section1 {
+min-height: 90%; 
+text-align:center
+}
+}
+
+.content {
+    text-align: center;
+}
+
+
+.loan-calculator {
+    font-family: "Roboto", sans-serif;
+    width: 600px;
+    margin: 24px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.loan-calculator .top{
+    background: #02274f;
+    color:#0b0e11;
+    padding: 32px;
+}
+
+h2 {
+    text-align: center;
+}
+
+label,
+input,
+button,
+h3 {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input,
+button {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #09090b;
+    border-radius: 3px;
+}
+
+button {
+    background-color: #f00d0d;
+    color: #07070a;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f50606;
+}
